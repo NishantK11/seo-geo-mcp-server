@@ -2,7 +2,7 @@
 
 > One Model Context Protocol server that gives Claude (and other MCP clients) both Google Search Console data and AI-visibility data, so you can ask "which pages lost Google clicks *and* AI citations this month?" in plain English.
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works.
+**Status:**  This README is the design. Code is added as each roadmap item works.
 
 ---
 
